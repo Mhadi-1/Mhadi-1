@@ -1,71 +1,51 @@
-# Hi, I'm Mhadi Ahmed! 👋  
-**Full Stack Developer | .NET Specialist**
+# Mhadi Ahmed Mohammed
 
-Welcome to my GitHub! I’m a passionate developer focused on building scalable  
-maintainable desktop applications using .NET technologies.  
-I enjoy solving complex problems, optimizing systems, and continuously learning.
+**Software Engineer | Full Stack Developer | C#, .NET & SQL Server**
 
----
+I'm a software engineer specializing in C# and .NET. I build RESTful APIs, SQL Server databases and Windows desktop applications. I'm also a co-founder of a cloud ERP platform for Saudi businesses, where I work on the multi-tenant architecture, role-based access and ZATCA e-invoicing requirements.
 
-## 🛠️ Tech Stack  
-- **Languages**: C#, C++
-- **Frameworks**: .NET (Core & Framework)  
-- **Database**: SQL Server, T-SQL, ADO.NET
-- **Design**: SOLID Principles,(Repository, Unit of Work)  
-- **Tools**: Git, GitHub
+Jeddah, Saudi Arabia · Arabic, English, Russian
 
----
+## Experience
 
-## 🌟 Featured Projects  
+**Co-founder & Software Engineer, Cloud ERP Platform** (Apr 2025 – present)
+- Designed a multi-tenant SaaS platform where companies manage stock, invoices and users independently.
+- Building role-based access controls and e-invoicing workflows that meet ZATCA requirements.
 
-### [Driving & Vehicle License System](https://github.com/Mhadi-1/Driving-Vehicle-License-System)  
-Desktop app for managing licenses and registrations with a 3-Tier architecture.  
-**Tech**: .NET Framework, WinForms, SQL Server, ADO.NET    
+**Software Engineer, IBS Software Services**, Maykop, Russia (Sep 2023 – Oct 2025)
+- Developed and maintained RESTful APIs in C# and .NET and integrated backend services with SQL Server.
+- Wrote and optimized SQL queries to improve database performance.
+- Debugged existing software and tested changes to verify fixes.
 
-### [Memeory Game](https://github.com/Mhadi-1/Memeory-Game)  
-A fun and interactive card-matching memory game developed using C# and .NET Framework.  
-Test your memory by flipping cards to find matching pairs within the fewest moves possible!.  
-**Tech**: .NET Framework, WinForms , SQL Server   
- 
-### [Prayer Timer](https://github.com/Mhadi-1/Prayer-Timer)  
-The Muslim Prayer Timer is a simple yet effective application built using C# and the .NET Framework.  
-project is designed to help users keep track of the five daily prayers.  
-providing timely notifications through a bell sound.  
-**Tech**: .NET Framework, WinForms 
+**Independent .NET Software Developer**, remote (Mar 2021 – present)
+- Build and maintain business applications with C#, Windows Forms and the .NET Framework.
+- Develop RESTful APIs and backend services that connect applications to SQL Server databases.
+- Design relational databases and organize application logic using OOP and SOLID principles.
 
-### [Note Pad](https://github.com/Mhadi-1/Note-Pad)  
-NotePad Application is a lightweight text editor designed for Windows operating systems  
-This project aims to provide users with a straightforward interface  
-for creating, editing, and saving text files  
-**Tech**: .NET Framework, WinForms 
+## Projects
 
-### [Timer alram application](https://github.com/Mhadi-1/Timer-Alarm)  
-The application developed using the .NET Framework.   
-it's a user-friendly application designed   
-to help users manage time effectively.   
-**Tech**: .NET Framework, WinForms 
+- [Driving & Vehicle License System](https://github.com/Mhadi-1/Driving-Vehicle-License-System): a three-tier Windows Forms application for license requests, exam scheduling, payments and issuance, with tools for administrators to review applications and generate reports. C#, .NET Framework, SQL Server, ADO.NET.
+- [Banking System](https://github.com/Mhadi-1/BANCKPROJECT): user authentication, account management, transaction processing and balance inquiries. C++.
+- [Draw & Paint](https://github.com/Mhadi-1/Draw-Paint): a drawing app with pencil, brush, shapes, eraser and a color picker. C#, Windows Forms.
+- [Note Pad](https://github.com/Mhadi-1/Note-Pad): a lightweight text editor for creating, editing and saving text files. C#, Windows Forms.
+- [Prayer Timer](https://github.com/Mhadi-1/Prayer-Timer): tracks the five daily prayers and rings a bell at each prayer time. C#, .NET Framework.
+- [Memory Game](https://github.com/Mhadi-1/Memeory-Game): a card-matching game where you find the pairs in as few moves as possible. C#, .NET Framework.
+- [Timer Alarm](https://github.com/Mhadi-1/Timer-Alarm): a timer and alarm app for managing time. C#, .NET Framework.
 
-### [Draw and Paint ](https://github.com/Mhadi-1/Draw-Paint)  
-A user-friendly desktop application.   
-allowing users to create digital artwork with ease. Features include.    
-Drawing Tools (Pencil, Brush, Shapes, Eraser)   
-Color Picker & Custom Palette   
-Layer Support & Image Import/Export (PNG, JPEG)   
-Undo/Redo Functionality   
-**Tech**: .NET Framework, WinForms    
-### [Pool-Clube-Billirad](https://github.com/Mhadi-1/Pool-Clube-Billirad)  
-Pool Club Billiard Is Small Simpile System built with .NET Framework (WinForms)!    
-This app helps staff at billiard clubs track    
-customers, manage playtime, and generate receipts easily.
+## Skills
 
----
+- **Programming:** C#, SQL, C++, JavaScript, HTML, CSS
+- **Backend:** ASP.NET, .NET Framework, RESTful APIs, API integration, JWT
+- **Data access:** SQL Server, Entity Framework, LINQ, ADO.NET, query optimization
+- **Design and desktop:** OOP, SOLID, data structures, MVC, MVVM, Windows Forms, XAML
 
-## 🎓 Education & Certifications  
-- **BSc in Computer Science** – Adyghe State University, Russia (2024)  
-- Completed **20 Courses** (ProgrammingAdvices)  
+## Education
 
----
+Bachelor of Technology/Engineering, Computers. Adyghe State University, Russia, 2024. GPA 4.0/5.0.
 
-## 📫 Connect with Me  
-- **Email**: [mhadiahmedcv@gmail.com](mailto:mhadiahmedcv@gmail.com)  
-- **LinkedIn**: [Mhadi Ahmed](https://www.linkedin.com/in/mhadi-ahmed-7064382a5) 
+ProgrammingAdvices courses: Intro to REST APIs, Database Connectivity, SQL Projects, Data Structures.
+
+## Contact
+
+- LinkedIn: [Mhadi Ahmed Mohammed](https://www.linkedin.com/in/mhadi-ahmed-mohammed-7064382a5/)
+- Email: mhody255@gmail.com
