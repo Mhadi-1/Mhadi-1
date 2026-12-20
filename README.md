@@ -2,7 +2,7 @@
 
 **Software Engineer | Full Stack Developer | C#, .NET & SQL Server**
 
-I'm a software engineer specializing in C# and .NET. I build RESTful APIs, SQL Server databases and Windows desktop applications. I'm also a co-founder of a cloud ERP platform for Saudi businesses, where I work on the multi-tenant architecture, role-based access and ZATCA e-invoicing requirements.
+I'm a Full Stack Engineer specializing in C# and .NET. I build RESTful APIs, SQL Server databases and the application logic that connects them. I'm also a co-founder of a cloud ERP platform for Saudi businesses, where I work on the multi-tenant architecture, role-based access and ZATCA e-invoicing requirements.
 
 Jeddah, Saudi Arabia · Arabic, English, Russian
 
